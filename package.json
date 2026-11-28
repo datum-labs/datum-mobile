@@ -35,7 +35,7 @@
     "expo-task-manager": "~57.0.21",
     "expo-web-browser": "~57.0.3",
     "jwt-decode": "^4.0.0",
-    "react": "19.2.9",
+    "react": "19.2.3",
     "react-native": "0.86.3",
     "react-native-gesture-handler": "~2.32.0",
     "react-native-marked": "8.3.4",
