@@ -1,0 +1,10 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "packageRules": [
+    {
+      "description": "react-native ships a renderer built for one exact React version and refuses to start when react differs (\"Incompatible React versions\"). CI never launches the native app, so a react bump merges green and breaks start-up. Move react, react-dom and react-test-renderer by hand in the change that moves react-native.",
+      "matchPackageNames": ["react", "react-dom", "react-test-renderer"],
+      "enabled": false
+    }
+  ]
+}
