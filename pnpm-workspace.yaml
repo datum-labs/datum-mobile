@@ -19,3 +19,5 @@ minimumReleaseAgeExclude:
   - expo-auth-session@57.0.15
   - expo-crypto@57.0.4
   - jest-expo@57.0.6
+overrides:
+  css-select: ^7.0.0
